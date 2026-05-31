@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.test
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build Files
+dist/
+build/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Runtime Files
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+docker-data/
+
+# Cache
+.cache/
